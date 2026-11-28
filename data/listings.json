@@ -2,6 +2,66 @@
  "list": "india-tech-product-company-jobs",
  "rows": [
   {
+   "apply_url": "https://instantjobsalert.com/go/356831?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Gartner",
+   "company_page_url": "https://instantjobsalert.com/companies/gartner",
+   "first_seen_at": "2026-11-28T18:37:14Z",
+   "is_remote": false,
+   "location": "Gurgaon",
+   "title": "Sr Data Analyst (Advanced Analytics + LLM/GenAI)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/356809?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "HPE (incl. Juniper Networks)",
+   "company_page_url": "https://instantjobsalert.com/companies/hpe-incl-juniper-networks",
+   "first_seen_at": "2026-11-28T16:33:09Z",
+   "is_remote": false,
+   "location": "Bengaluru, Karnātaka, India",
+   "title": "HPC - Principal DevOps Engineer (Networking)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/356806?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "HPE (incl. Juniper Networks)",
+   "company_page_url": "https://instantjobsalert.com/companies/hpe-incl-juniper-networks",
+   "first_seen_at": "2026-11-28T16:10:35Z",
+   "is_remote": false,
+   "location": "Kondapur, Telangana, India",
+   "title": "Software Quality Assurance Engineer (ITOM)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/356801?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Okta",
+   "company_page_url": "https://instantjobsalert.com/companies/okta",
+   "first_seen_at": "2026-11-28T15:49:00Z",
+   "is_remote": false,
+   "location": "Bengaluru",
+   "title": "Senior Software Engineer - (Java & System design)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/356630?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Microsoft",
+   "company_page_url": "https://instantjobsalert.com/companies/microsoft",
+   "first_seen_at": "2026-11-28T13:29:48Z",
+   "is_remote": false,
+   "location": "India, Karnataka, Bangalore",
+   "title": "Software Engineer II"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/356624?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "VOIS (Vodafone)",
+   "company_page_url": "https://instantjobsalert.com/companies/vois-vodafone",
+   "first_seen_at": "2026-11-28T12:50:38Z",
+   "is_remote": false,
+   "location": "Pune, India",
+   "title": "Assistant Manager_M365 Defender Email Security Specialist - Pune"
+  },
+  {
    "apply_url": "https://instantjobsalert.com/go/356409?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Salesforce",
@@ -2852,16 +2912,6 @@
    "title": "Manager Site Reliability Engineer"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/323624?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-25T16:23:03Z",
-   "company": "PayPal",
-   "company_page_url": "https://instantjobsalert.com/companies/paypal",
-   "first_seen_at": "2026-11-25T12:28:51Z",
-   "is_remote": false,
-   "location": "Bangalore, Karnataka, India, Chennai, Tamil Nadu, India",
-   "title": "Software Engineer, Android"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/323613?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "GoKwik",
@@ -2880,16 +2930,6 @@
    "is_remote": false,
    "location": "Bangalore, in",
    "title": "Senior Software Engineer, Backend"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323580?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-25T16:23:03Z",
-   "company": "PayPal",
-   "company_page_url": "https://instantjobsalert.com/companies/paypal",
-   "first_seen_at": "2026-11-25T12:17:25Z",
-   "is_remote": false,
-   "location": "Bangalore, Karnataka, India",
-   "title": "Senior Software Engineer - Backend"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/323563?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -2960,46 +3000,6 @@
    "is_remote": false,
    "location": "BENGALURU, KARNATAKA, India",
    "title": "Software Development Consultant (Cerner Command Language)"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323368?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "Applied AI Architect for Oracle Fusion ERP and SCM"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323366?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "Senior Integrated Technology Architect"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323364?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "India",
-   "title": "Applied AI Architect"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323363?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "India",
-   "title": "Senior Data Architect"
   }
  ]
 }

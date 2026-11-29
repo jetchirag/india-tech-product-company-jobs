@@ -63,7 +63,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/356409?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-28T23:52:14Z",
    "company": "Salesforce",
    "company_page_url": "https://instantjobsalert.com/companies/salesforce",
    "first_seen_at": "2026-11-28T06:57:38Z",
@@ -830,16 +830,6 @@
    "is_remote": false,
    "location": "Bangalore, India Office (BANGALORE)",
    "title": "Sr. ServiceNow ITOM Developer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/350232?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Mastercard",
-   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
-   "first_seen_at": "2026-11-27T07:26:29Z",
-   "is_remote": false,
-   "location": "Pune, India",
-   "title": "Senior Software Engineer"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/350197?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -1833,7 +1823,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/330742?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-28T21:03:19Z",
    "company": "American Express",
    "company_page_url": "https://instantjobsalert.com/companies/american-express",
    "first_seen_at": "2026-11-26T09:15:15Z",
@@ -2833,7 +2823,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/324131?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-28T22:29:39Z",
    "company": "Gartner",
    "company_page_url": "https://instantjobsalert.com/companies/gartner",
    "first_seen_at": "2026-11-25T13:40:51Z",
@@ -2960,6 +2950,16 @@
    "is_remote": false,
    "location": "India, Telangana, Hyderabad",
    "title": "Software Engineer II"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/323442?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Mastercard",
+   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
+   "first_seen_at": "2026-11-25T11:52:28Z",
+   "is_remote": false,
+   "location": "Pune, India",
+   "title": "Senior Software Engineer"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/323439?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",

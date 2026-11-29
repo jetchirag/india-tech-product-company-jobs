@@ -2,6 +2,36 @@
  "list": "india-tech-product-company-jobs",
  "rows": [
   {
+   "apply_url": "https://instantjobsalert.com/go/357100?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Bosch",
+   "company_page_url": "https://instantjobsalert.com/companies/bosch",
+   "first_seen_at": "2026-11-29T07:25:34Z",
+   "is_remote": false,
+   "location": "bangalore, in",
+   "title": "SAP S4HANA Data Migration – Manager"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357095?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Booking Holdings",
+   "company_page_url": "https://instantjobsalert.com/companies/booking-holdings",
+   "first_seen_at": "2026-11-29T07:20:54Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Full Stack Engineer II"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357070?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Oracle",
+   "company_page_url": "https://instantjobsalert.com/companies/oracle",
+   "first_seen_at": "2026-11-29T05:42:54Z",
+   "is_remote": false,
+   "location": "BENGALURU, KARNATAKA, India",
+   "title": "CX Enterprise Architect Consulting Technical Manager"
+  },
+  {
    "apply_url": "https://instantjobsalert.com/go/356831?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Gartner",
@@ -553,7 +583,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352318?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-29T04:51:14Z",
    "company": "Akamai",
    "company_page_url": "https://instantjobsalert.com/companies/akamai",
    "first_seen_at": "2026-11-27T09:48:44Z",
@@ -620,16 +650,6 @@
    "is_remote": false,
    "location": "Pune, India",
    "title": "Lead Software Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/352235?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Akamai",
-   "company_page_url": "https://instantjobsalert.com/companies/akamai",
-   "first_seen_at": "2026-11-27T09:35:54Z",
-   "is_remote": true,
-   "location": "India",
-   "title": "Senior Software Development Engineer in Test"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352165?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -982,6 +1002,16 @@
    "title": "Software Development Engineer - II"
   },
   {
+   "apply_url": "https://instantjobsalert.com/go/343404?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Akamai",
+   "company_page_url": "https://instantjobsalert.com/companies/akamai",
+   "first_seen_at": "2026-11-27T06:18:14Z",
+   "is_remote": true,
+   "location": "India",
+   "title": "Senior Software Development Engineer in Test"
+  },
+  {
    "apply_url": "https://instantjobsalert.com/go/343398?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Okta",
@@ -1193,7 +1223,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/342645?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-29T06:59:59Z",
    "company": "Booking Holdings",
    "company_page_url": "https://instantjobsalert.com/companies/booking-holdings",
    "first_seen_at": "2026-11-26T23:18:59Z",
@@ -1542,16 +1572,6 @@
    "title": "Director of Engineering, Payments"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/331545?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-26T11:26:39Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "CX Enterprise Architect Consulting Technical Manager"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/331543?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Oracle",
@@ -1623,7 +1643,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/331320?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-29T07:36:24Z",
    "company": "Conga",
    "company_page_url": "https://instantjobsalert.com/companies/conga",
    "first_seen_at": "2026-11-26T10:54:14Z",
@@ -2113,7 +2133,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/329857?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-26T23:18:59Z",
+   "closed_at": null,
    "company": "Booking Holdings",
    "company_page_url": "https://instantjobsalert.com/companies/booking-holdings",
    "first_seen_at": "2026-11-26T06:36:29Z",
@@ -2210,16 +2230,6 @@
    "is_remote": false,
    "location": "India - Gurgaon",
    "title": "Director, Software Development Engineering"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/329772?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-26T07:11:34Z",
-   "company": "H&M",
-   "company_page_url": "https://instantjobsalert.com/companies/hm",
-   "first_seen_at": "2026-11-26T06:12:04Z",
-   "is_remote": false,
-   "location": "Bangalore, Karnataka, in",
-   "title": "Senior Software Engineer - .Net"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/329758?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -2462,16 +2472,6 @@
    "title": "Senior Engineer QA & QC"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/329430?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-26T07:58:10Z",
-   "company": "Ericsson",
-   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
-   "first_seen_at": "2026-11-26T04:36:29Z",
-   "is_remote": false,
-   "location": "Kolkata, West Bengal, India",
-   "title": "Senior DevOps Engineer II"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/329412?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Atlassian",
@@ -2550,16 +2550,6 @@
    "is_remote": false,
    "location": "telengana, in",
    "title": "SDS S/4 HANA ABAP Developer CC3 Mar'26"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/329335?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-26T04:26:24Z",
-   "company": "Grab",
-   "company_page_url": "https://instantjobsalert.com/companies/grab",
-   "first_seen_at": "2026-11-26T04:11:59Z",
-   "is_remote": false,
-   "location": "Bangalore, in",
-   "title": "Senior Software Engineer, Backend - Lending"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/329307?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -3000,6 +2990,16 @@
    "is_remote": false,
    "location": "BENGALURU, KARNATAKA, India",
    "title": "Software Development Consultant (Cerner Command Language)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/323368?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Oracle",
+   "company_page_url": "https://instantjobsalert.com/companies/oracle",
+   "first_seen_at": "2026-11-25T11:39:13Z",
+   "is_remote": false,
+   "location": "BENGALURU, KARNATAKA, India",
+   "title": "Applied AI Architect for Oracle Fusion ERP and SCM"
   }
  ]
 }

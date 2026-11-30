@@ -2,6 +2,16 @@
  "list": "india-tech-product-company-jobs",
  "rows": [
   {
+   "apply_url": "https://instantjobsalert.com/go/357299?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Micron",
+   "company_page_url": "https://instantjobsalert.com/companies/micron",
+   "first_seen_at": "2026-11-29T18:41:04Z",
+   "is_remote": false,
+   "location": "Sanand - 303A - AT, SSD, MOD, India",
+   "title": "SNR ENGINEER, PKG RELIABILITY (Data Science and AI Focused)"
+  },
+  {
    "apply_url": "https://instantjobsalert.com/go/357274?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Ericsson",
@@ -443,7 +453,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/353010?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-29T22:59:09Z",
    "company": "Akamai",
    "company_page_url": "https://instantjobsalert.com/companies/akamai",
    "first_seen_at": "2026-11-27T11:24:47Z",
@@ -483,7 +493,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352883?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-29T22:59:09Z",
    "company": "Akamai",
    "company_page_url": "https://instantjobsalert.com/companies/akamai",
    "first_seen_at": "2026-11-27T11:01:42Z",
@@ -523,7 +533,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352632?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-29T17:45:34Z",
    "company": "Honeywell",
    "company_page_url": "https://instantjobsalert.com/companies/honeywell",
    "first_seen_at": "2026-11-27T10:38:28Z",
@@ -1762,16 +1772,6 @@
    "title": "Software Engineer - Databricks"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/331087?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-26T17:45:36Z",
-   "company": "Salesforce",
-   "company_page_url": "https://instantjobsalert.com/companies/salesforce",
-   "first_seen_at": "2026-11-26T09:57:19Z",
-   "is_remote": false,
-   "location": "India - Hyderabad",
-   "title": "Software Engineering MTS"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/331013?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Microsoft",
@@ -2902,16 +2902,6 @@
    "title": "Lead System Hardware Engineer"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/323528?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-26T20:12:26Z",
-   "company": "Texas Instruments",
-   "company_page_url": "https://instantjobsalert.com/companies/texas-instruments",
-   "first_seen_at": "2026-11-25T12:05:45Z",
-   "is_remote": false,
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Physical Design Engineer"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/323527?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Microsoft",
@@ -3000,6 +2990,16 @@
    "is_remote": false,
    "location": "India",
    "title": "Applied AI Architect"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/323363?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Oracle",
+   "company_page_url": "https://instantjobsalert.com/companies/oracle",
+   "first_seen_at": "2026-11-25T11:39:13Z",
+   "is_remote": false,
+   "location": "India",
+   "title": "Senior Data Architect"
   }
  ]
 }

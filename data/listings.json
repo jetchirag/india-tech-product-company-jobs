@@ -2,6 +2,586 @@
  "list": "india-tech-product-company-jobs",
  "rows": [
   {
+   "apply_url": "https://instantjobsalert.com/go/358712?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Everpure",
+   "company_page_url": "https://instantjobsalert.com/companies/everpure",
+   "first_seen_at": "2026-11-30T07:59:19Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Senior Quality Assurance Engineer -Salesforce + CPQ"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358706?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Microsoft",
+   "company_page_url": "https://instantjobsalert.com/companies/microsoft",
+   "first_seen_at": "2026-11-30T07:57:24Z",
+   "is_remote": false,
+   "location": "India, Telangana, Hyderabad",
+   "title": "Principal Software Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358672?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Mastercard",
+   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
+   "first_seen_at": "2026-11-30T07:46:29Z",
+   "is_remote": false,
+   "location": "Hyderabad, India",
+   "title": "Senior Data Engineer-2"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358671?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Mastercard",
+   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
+   "first_seen_at": "2026-11-30T07:46:29Z",
+   "is_remote": false,
+   "location": "Hyderabad, India",
+   "title": "Senior Data Engineer-3"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358667?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Qualcomm",
+   "company_page_url": "https://instantjobsalert.com/companies/qualcomm",
+   "first_seen_at": "2026-11-30T07:45:39Z",
+   "is_remote": false,
+   "location": "Hyderabad, Telangāna, India",
+   "title": "Associate Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358665?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Everpure",
+   "company_page_url": "https://instantjobsalert.com/companies/everpure",
+   "first_seen_at": "2026-11-30T07:45:10Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Senior Quality Assurance Engineer-Zuora"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358661?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "HP",
+   "company_page_url": "https://instantjobsalert.com/companies/hp",
+   "first_seen_at": "2026-11-30T07:44:39Z",
+   "is_remote": false,
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Data Scientist"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358659?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "HPE (incl. Juniper Networks)",
+   "company_page_url": "https://instantjobsalert.com/companies/hpe-incl-juniper-networks",
+   "first_seen_at": "2026-11-30T07:43:19Z",
+   "is_remote": false,
+   "location": "Bengaluru, Karnātaka, India",
+   "title": "Systems/Software Engineer - (Networking, Linux, C, C++)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358649?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Tesco",
+   "company_page_url": "https://instantjobsalert.com/companies/tesco",
+   "first_seen_at": "2026-11-30T07:41:19Z",
+   "is_remote": false,
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Software Development Engineer II"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358571?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Marvell",
+   "company_page_url": "https://instantjobsalert.com/companies/marvell",
+   "first_seen_at": "2026-11-30T07:24:19Z",
+   "is_remote": false,
+   "location": "Bangalore",
+   "title": "Package layout Design Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358534?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Mastercard",
+   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
+   "first_seen_at": "2026-11-30T07:19:59Z",
+   "is_remote": false,
+   "location": "Pune, India",
+   "title": "Lead Software Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358526?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Microsoft",
+   "company_page_url": "https://instantjobsalert.com/companies/microsoft",
+   "first_seen_at": "2026-11-30T07:18:39Z",
+   "is_remote": false,
+   "location": "India, Karnataka, Bangalore",
+   "title": "Senior Hardware Board Design Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358521?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Toast",
+   "company_page_url": "https://instantjobsalert.com/companies/toast",
+   "first_seen_at": "2026-11-30T07:18:04Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Staff Software Engineer, Android"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358512?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Tamara",
+   "company_page_url": "https://instantjobsalert.com/companies/tamara",
+   "first_seen_at": "2026-11-30T07:15:24Z",
+   "is_remote": false,
+   "location": "India",
+   "title": "Senior Data Engineering Manager"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358472?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Mastercard",
+   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
+   "first_seen_at": "2026-11-30T07:05:29Z",
+   "is_remote": false,
+   "location": "Pune, India",
+   "title": "Lead Software Engineer (Connex)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358457?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "RTX",
+   "company_page_url": "https://instantjobsalert.com/companies/rtx",
+   "first_seen_at": "2026-11-30T07:00:44Z",
+   "is_remote": false,
+   "location": "IN-KA-BENGALURU-NORTHGATE ~ Sy No 2, 2 Venkatala Village ~ SY NO 2, 2 VENKATALA VILLAGE, Yelahanka Hobli",
+   "title": "Lead Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358456?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Everpure",
+   "company_page_url": "https://instantjobsalert.com/companies/everpure",
+   "first_seen_at": "2026-11-30T07:00:19Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Member of Technical Staff - Flash Blade (AI Infra/Systems)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358452?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Renesas Electronics",
+   "company_page_url": "https://instantjobsalert.com/companies/renesas-electronics",
+   "first_seen_at": "2026-11-30T06:58:19Z",
+   "is_remote": false,
+   "location": "Dummy, in",
+   "title": "Sr Software Engineer – Backend"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358443?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "ConnectWise",
+   "company_page_url": "https://instantjobsalert.com/companies/connectwise",
+   "first_seen_at": "2026-11-30T06:53:10Z",
+   "is_remote": false,
+   "location": "Pune, IND",
+   "title": "Manager, Quality Engineering"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358331?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Ericsson",
+   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
+   "first_seen_at": "2026-11-30T06:31:14Z",
+   "is_remote": false,
+   "location": "Noida, Uttar Pradesh, India",
+   "title": "Assistant Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358329?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Qualcomm",
+   "company_page_url": "https://instantjobsalert.com/companies/qualcomm",
+   "first_seen_at": "2026-11-30T06:30:54Z",
+   "is_remote": false,
+   "location": "Hyderabad, Telangāna, India",
+   "title": "Data Scientist"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358280?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Eli Lilly",
+   "company_page_url": "https://instantjobsalert.com/companies/eli-lilly",
+   "first_seen_at": "2026-11-30T06:17:54Z",
+   "is_remote": false,
+   "location": "India, Hyderabad",
+   "title": "Senior ServiceNow Platform Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358278?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Ericsson",
+   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
+   "first_seen_at": "2026-11-30T06:16:49Z",
+   "is_remote": false,
+   "location": "Noida, Uttar Pradesh, India, Gurgaon, Haryana, India, Bangalore, Karnataka, India",
+   "title": "Helix Developer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358275?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Nokia",
+   "company_page_url": "https://instantjobsalert.com/companies/nokia",
+   "first_seen_at": "2026-11-30T06:15:24Z",
+   "is_remote": false,
+   "location": "India",
+   "title": "Senior Firmware Development Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358273?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "UiPath",
+   "company_page_url": "https://instantjobsalert.com/companies/uipath",
+   "first_seen_at": "2026-11-30T06:15:19Z",
+   "is_remote": false,
+   "location": "Bangalore - Engineering",
+   "title": "Software Engineer II"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358243?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Bosch",
+   "company_page_url": "https://instantjobsalert.com/companies/bosch",
+   "first_seen_at": "2026-11-30T06:10:09Z",
+   "is_remote": false,
+   "location": "coimbatore, in",
+   "title": "Senior Hardware Design Engineer – Braking Systems"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358227?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Qualcomm",
+   "company_page_url": "https://instantjobsalert.com/companies/qualcomm",
+   "first_seen_at": "2026-11-30T06:07:14Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "RTL Design - Sr Staff Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358203?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "New Relic",
+   "company_page_url": "https://instantjobsalert.com/companies/new-relic",
+   "first_seen_at": "2026-11-30T05:59:49Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Software Engineer 2"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358192?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Eruditus",
+   "company_page_url": "https://instantjobsalert.com/companies/eruditus",
+   "first_seen_at": "2026-11-30T05:56:24Z",
+   "is_remote": false,
+   "location": "Mumbai, Maharashtra, India",
+   "title": "Assistant Professor - Artificial Intelligence / Machine Learning (AI/ML) | Illinois Tech, Mumbai, India"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358190?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Entain",
+   "company_page_url": "https://instantjobsalert.com/companies/entain",
+   "first_seen_at": "2026-11-30T05:56:14Z",
+   "is_remote": false,
+   "location": "Pune, Maharashtra, in",
+   "title": "Software Development Engineer III"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358155?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Skyroot Aerospace",
+   "company_page_url": "https://instantjobsalert.com/companies/skyroot-aerospace",
+   "first_seen_at": "2026-11-30T05:43:34Z",
+   "is_remote": false,
+   "location": "Hyderabad, Telangana, India",
+   "title": "Tool Design Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358145?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Qualcomm",
+   "company_page_url": "https://instantjobsalert.com/companies/qualcomm",
+   "first_seen_at": "2026-11-30T05:40:34Z",
+   "is_remote": false,
+   "location": "Hyderabad, Telangāna, India",
+   "title": "Engineer, Staff-Machine Learning-Embedded,C++"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358131?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Akamai",
+   "company_page_url": "https://instantjobsalert.com/companies/akamai",
+   "first_seen_at": "2026-11-30T05:38:29Z",
+   "is_remote": true,
+   "location": "India",
+   "title": "Manager Engineering"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358124?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Oracle",
+   "company_page_url": "https://instantjobsalert.com/companies/oracle",
+   "first_seen_at": "2026-11-30T05:35:04Z",
+   "is_remote": false,
+   "location": "HYDERABAD, TELANGANA, India",
+   "title": "Applied AI Architect"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358123?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Oracle",
+   "company_page_url": "https://instantjobsalert.com/companies/oracle",
+   "first_seen_at": "2026-11-30T05:35:04Z",
+   "is_remote": false,
+   "location": "BENGALURU, KARNATAKA, India",
+   "title": "Applied AI Architect"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358122?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Oracle",
+   "company_page_url": "https://instantjobsalert.com/companies/oracle",
+   "first_seen_at": "2026-11-30T05:35:04Z",
+   "is_remote": false,
+   "location": "BENGALURU, KARNATAKA, India",
+   "title": "Applied AI Architect for Oracle Fusion Applications"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358101?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Stryker",
+   "company_page_url": "https://instantjobsalert.com/companies/stryker",
+   "first_seen_at": "2026-11-30T05:31:44Z",
+   "is_remote": false,
+   "location": "Bengaluru, India",
+   "title": "Staff Engineer- Clinical Data Engineering"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358094?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Micron",
+   "company_page_url": "https://instantjobsalert.com/companies/micron",
+   "first_seen_at": "2026-11-30T05:28:04Z",
+   "is_remote": false,
+   "location": "Hyderabad - Phoenix Aquila, India",
+   "title": "Principal Analog Design Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358089?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "OneTrust",
+   "company_page_url": "https://instantjobsalert.com/companies/onetrust",
+   "first_seen_at": "2026-11-30T05:25:54Z",
+   "is_remote": false,
+   "location": "Bengaluru, India",
+   "title": "Senior Staff Software Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358083?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "MoEngage",
+   "company_page_url": "https://instantjobsalert.com/companies/moengage",
+   "first_seen_at": "2026-11-30T05:24:40Z",
+   "is_remote": false,
+   "location": "Bengaluru, Karnataka, India",
+   "title": "Senior Engineering Manager"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358081?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Scripbox",
+   "company_page_url": "https://instantjobsalert.com/companies/scripbox",
+   "first_seen_at": "2026-11-30T05:23:44Z",
+   "is_remote": false,
+   "location": "Bangalore, Bangalore, Karnataka, India",
+   "title": "Software engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358074?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Entain",
+   "company_page_url": "https://instantjobsalert.com/companies/entain",
+   "first_seen_at": "2026-11-30T05:20:09Z",
+   "is_remote": false,
+   "location": "Hyderabad, Telangana, in",
+   "title": "Software Development Engineer II"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358038?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "American Express",
+   "company_page_url": "https://instantjobsalert.com/companies/american-express",
+   "first_seen_at": "2026-11-30T05:06:09Z",
+   "is_remote": false,
+   "location": "Bengaluru, KA, India",
+   "title": "Sr Software Engineer I"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358027?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Bosch",
+   "company_page_url": "https://instantjobsalert.com/companies/bosch",
+   "first_seen_at": "2026-11-30T05:03:49Z",
+   "is_remote": false,
+   "location": "Bengaluru, KA, in",
+   "title": "Senior DevOps Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358026?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "AMD",
+   "company_page_url": "https://instantjobsalert.com/companies/amd",
+   "first_seen_at": "2026-11-30T05:03:04Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Senior Embedded Software Tools Lead"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358014?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Ericsson",
+   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
+   "first_seen_at": "2026-11-30T04:59:24Z",
+   "is_remote": false,
+   "location": "Kolkata, West Bengal, India",
+   "title": "Data Scientist"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/358003?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "HPE (incl. Juniper Networks)",
+   "company_page_url": "https://instantjobsalert.com/companies/hpe-incl-juniper-networks",
+   "first_seen_at": "2026-11-30T04:52:19Z",
+   "is_remote": false,
+   "location": "Bengaluru, Karnātaka, India",
+   "title": "Software Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357990?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "SIXT",
+   "company_page_url": "https://instantjobsalert.com/companies/sixt",
+   "first_seen_at": "2026-11-30T04:48:59Z",
+   "is_remote": false,
+   "location": "Bengaluru, Karnataka, in",
+   "title": "Site Reliability Engineer II (AI Engineer)"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357977?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Ericsson",
+   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
+   "first_seen_at": "2026-11-30T04:46:49Z",
+   "is_remote": false,
+   "location": "Bangalore, Karnataka, India",
+   "title": "Technical Lead - Python"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357975?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "GE HealthCare",
+   "company_page_url": "https://instantjobsalert.com/companies/ge-healthcare",
+   "first_seen_at": "2026-11-30T04:42:09Z",
+   "is_remote": false,
+   "location": "Bengaluru",
+   "title": "Staff Quality Assurance Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357941?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Ericsson",
+   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
+   "first_seen_at": "2026-11-30T04:18:24Z",
+   "is_remote": false,
+   "location": "Noida, Uttar Pradesh, India",
+   "title": "Data Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357939?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Ericsson",
+   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
+   "first_seen_at": "2026-11-30T04:18:24Z",
+   "is_remote": false,
+   "location": "Noida, Uttar Pradesh, India, Bangalore, Karnataka, India",
+   "title": "Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357919?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "AMD",
+   "company_page_url": "https://instantjobsalert.com/companies/amd",
+   "first_seen_at": "2026-11-30T04:13:10Z",
+   "is_remote": false,
+   "location": "Bangalore, India",
+   "title": "Senior Embedded Linux Development Manager"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357873?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Bosch",
+   "company_page_url": "https://instantjobsalert.com/companies/bosch",
+   "first_seen_at": "2026-11-30T03:48:39Z",
+   "is_remote": false,
+   "location": "Bengaluru, KA, in",
+   "title": "IN_RBAI_Project Coordinator and Full stack developer_IN"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357756?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Wabtec",
+   "company_page_url": "https://instantjobsalert.com/companies/wabtec",
+   "first_seen_at": "2026-11-30T03:17:34Z",
+   "is_remote": false,
+   "location": "Bengaluru, KA, in",
+   "title": "Senior Cybersecurity Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357634?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "GE Aerospace",
+   "company_page_url": "https://instantjobsalert.com/companies/ge-aerospace",
+   "first_seen_at": "2026-11-30T02:01:04Z",
+   "is_remote": false,
+   "location": "Bengaluru",
+   "title": "Staff Data Scientist - AI"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357627?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Broadcom",
+   "company_page_url": "https://instantjobsalert.com/companies/broadcom",
+   "first_seen_at": "2026-11-30T01:54:24Z",
+   "is_remote": false,
+   "location": "IND-Bangalore Electronic City - S1",
+   "title": "Chip Design Engineer"
+  },
+  {
+   "apply_url": "https://instantjobsalert.com/go/357626?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "closed_at": null,
+   "company": "Broadcom",
+   "company_page_url": "https://instantjobsalert.com/companies/broadcom",
+   "first_seen_at": "2026-11-30T01:54:24Z",
+   "is_remote": false,
+   "location": "IND-Bangalore Electronic City - S1",
+   "title": "Physical Design Engineer"
+  },
+  {
    "apply_url": "https://instantjobsalert.com/go/357299?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Micron",
@@ -202,16 +782,6 @@
    "title": "Oracle Fusion HCM COnsultant (Absence & OTL)"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/355457?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-27T17:37:07Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "Oracle Fusion HCM Consultant - (Ansence & OTL)"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/355454?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Oracle",
@@ -403,7 +973,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/353241?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T05:48:04Z",
    "company": "Meesho",
    "company_page_url": "https://instantjobsalert.com/companies/meesho",
    "first_seen_at": "2026-11-27T11:50:32Z",
@@ -413,7 +983,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/353240?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T05:48:04Z",
    "company": "Meesho",
    "company_page_url": "https://instantjobsalert.com/companies/meesho",
    "first_seen_at": "2026-11-27T11:50:32Z",
@@ -433,7 +1003,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/353028?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T20:10:02Z",
+   "closed_at": null,
    "company": "Salesforce",
    "company_page_url": "https://instantjobsalert.com/companies/salesforce",
    "first_seen_at": "2026-11-27T11:27:27Z",
@@ -493,7 +1063,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352883?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-29T22:59:09Z",
+   "closed_at": null,
    "company": "Akamai",
    "company_page_url": "https://instantjobsalert.com/companies/akamai",
    "first_seen_at": "2026-11-27T11:01:42Z",
@@ -682,14 +1252,14 @@
    "title": "Lead Software Engineer (Java)"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/352251?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
+   "apply_url": "https://instantjobsalert.com/go/352235?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
-   "company": "Mastercard",
-   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
-   "first_seen_at": "2026-11-27T09:40:29Z",
-   "is_remote": false,
-   "location": "Pune, India",
-   "title": "Lead Software Engineer"
+   "company": "Akamai",
+   "company_page_url": "https://instantjobsalert.com/companies/akamai",
+   "first_seen_at": "2026-11-27T09:35:54Z",
+   "is_remote": true,
+   "location": "India",
+   "title": "Senior Software Development Engineer in Test"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/352165?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -790,16 +1360,6 @@
    "is_remote": false,
    "location": "bangalore, in",
    "title": "Hardware Design Engineer (Power Electronics)"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/350444?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T09:09:39Z",
-   "company": "New Relic",
-   "company_page_url": "https://instantjobsalert.com/companies/new-relic",
-   "first_seen_at": "2026-11-27T08:31:56Z",
-   "is_remote": false,
-   "location": "Bangalore, India",
-   "title": "Software Engineer 2"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/350439?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -923,7 +1483,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/350125?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T07:58:49Z",
    "company": "Abnormal Security",
    "company_page_url": "https://instantjobsalert.com/companies/abnormal-security",
    "first_seen_at": "2026-11-27T07:07:59Z",
@@ -1012,16 +1572,6 @@
    "title": "Senior GRC Analyst"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/343445?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "OneTrust",
-   "company_page_url": "https://instantjobsalert.com/companies/onetrust",
-   "first_seen_at": "2026-11-27T06:27:49Z",
-   "is_remote": false,
-   "location": "Bengaluru, India",
-   "title": "Senior Staff Software Engineer"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/343409?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Unilever (incl. Hindustan Unilever)",
@@ -1040,16 +1590,6 @@
    "is_remote": false,
    "location": "Bangalore, KA, India",
    "title": "Software Development Engineer - II"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/343404?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Akamai",
-   "company_page_url": "https://instantjobsalert.com/companies/akamai",
-   "first_seen_at": "2026-11-27T06:18:14Z",
-   "is_remote": true,
-   "location": "India",
-   "title": "Senior Software Development Engineer in Test"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/343398?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -1342,16 +1882,6 @@
    "title": "Sr System Design Engineer"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/333490?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T04:47:39Z",
-   "company": "Akamai",
-   "company_page_url": "https://instantjobsalert.com/companies/akamai",
-   "first_seen_at": "2026-11-26T16:34:01Z",
-   "is_remote": true,
-   "location": "India",
-   "title": "Principal Software Engineer"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/333386?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "RTX",
@@ -1390,16 +1920,6 @@
    "is_remote": false,
    "location": "India",
    "title": "Platform Software Engineer 2"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/333203?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "HPE (incl. Juniper Networks)",
-   "company_page_url": "https://instantjobsalert.com/companies/hpe-incl-juniper-networks",
-   "first_seen_at": "2026-11-26T15:10:41Z",
-   "is_remote": false,
-   "location": "Bengaluru, Karnātaka, India",
-   "title": "Software Engineer"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/333072?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -1560,16 +2080,6 @@
    "is_remote": false,
    "location": "IN - Bengaluru, India",
    "title": "Sr. Manager,Data Engineering-Data Governance, Metadata/Catalog, Data Quality/Observability, Engineering Leadership-12yrs- 15 yrs"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/332145?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T06:05:39Z",
-   "company": "Commvault",
-   "company_page_url": "https://instantjobsalert.com/companies/commvault",
-   "first_seen_at": "2026-11-26T11:58:04Z",
-   "is_remote": false,
-   "location": "Bangalore, India, Pune, India",
-   "title": "Senior AI Engineer"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/331955?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -1893,7 +2403,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/330662?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T06:49:29Z",
    "company": "FamPay",
    "company_page_url": "https://instantjobsalert.com/companies/fampay",
    "first_seen_at": "2026-11-26T08:59:24Z",
@@ -1993,7 +2503,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/330253?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T05:43:59Z",
    "company": "Razorpay",
    "company_page_url": "https://instantjobsalert.com/companies/razorpay",
    "first_seen_at": "2026-11-26T07:55:34Z",
@@ -2042,26 +2552,6 @@
    "title": "Sr Software Engineer - Java ( MuleSoft/Informatica)"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/330133?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T07:57:49Z",
-   "company": "Conga",
-   "company_page_url": "https://instantjobsalert.com/companies/conga",
-   "first_seen_at": "2026-11-26T07:19:34Z",
-   "is_remote": false,
-   "location": "India - Bangalore",
-   "title": "Software Engineer, DevOps"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/330132?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Entain",
-   "company_page_url": "https://instantjobsalert.com/companies/entain",
-   "first_seen_at": "2026-11-26T07:19:29Z",
-   "is_remote": false,
-   "location": "Hyderabad, Telangana, in",
-   "title": "Software Development Engineer II"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/330129?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": null,
    "company": "Eli Lilly",
@@ -2070,16 +2560,6 @@
    "is_remote": false,
    "location": "India, Bengaluru",
    "title": "eCOA Build Programmer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/330128?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T05:56:09Z",
-   "company": "GoKwik",
-   "company_page_url": "https://instantjobsalert.com/companies/gokwik",
-   "first_seen_at": "2026-11-26T07:17:49Z",
-   "is_remote": false,
-   "location": "Bangalore, KA, India, Gurugram, HR, India",
-   "title": "Software Development Engineer - II"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/330103?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -2133,7 +2613,7 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/329889?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T07:53:19Z",
    "company": "eBay",
    "company_page_url": "https://instantjobsalert.com/companies/ebay",
    "first_seen_at": "2026-11-26T06:43:29Z",
@@ -2242,16 +2722,6 @@
    "title": "Staff Data Engineer"
   },
   {
-   "apply_url": "https://instantjobsalert.com/go/329721?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Tesco",
-   "company_page_url": "https://instantjobsalert.com/companies/tesco",
-   "first_seen_at": "2026-11-26T06:00:55Z",
-   "is_remote": false,
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Software Development Engineer II"
-  },
-  {
    "apply_url": "https://instantjobsalert.com/go/329717?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
    "closed_at": "2026-11-27T23:37:26Z",
    "company": "Mastercard",
@@ -2303,33 +2773,13 @@
   },
   {
    "apply_url": "https://instantjobsalert.com/go/329685?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
+   "closed_at": "2026-11-30T07:35:39Z",
    "company": "Matillion",
    "company_page_url": "https://instantjobsalert.com/companies/matillion",
    "first_seen_at": "2026-11-26T05:53:19Z",
    "is_remote": false,
    "location": "Hyderabad",
    "title": "Senior IT Systems Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/329664?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T05:32:29Z",
-   "company": "CommerceIQ",
-   "company_page_url": "https://instantjobsalert.com/companies/commerceiq",
-   "first_seen_at": "2026-11-26T05:51:00Z",
-   "is_remote": false,
-   "location": "Bengaluru, Karnataka, India",
-   "title": "SDE - Intern ( UI )"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/329662?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T04:53:34Z",
-   "company": "CommerceIQ",
-   "company_page_url": "https://instantjobsalert.com/companies/commerceiq",
-   "first_seen_at": "2026-11-26T05:51:00Z",
-   "is_remote": false,
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Data Scientist - Intern"
   },
   {
    "apply_url": "https://instantjobsalert.com/go/329660?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
@@ -2550,456 +3000,6 @@
    "is_remote": false,
    "location": "Mumbai, MH",
    "title": "Assistant Project Lead - QA/QC Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/329301?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Nokia",
-   "company_page_url": "https://instantjobsalert.com/companies/nokia",
-   "first_seen_at": "2026-11-26T03:52:04Z",
-   "is_remote": false,
-   "location": "India",
-   "title": "Security Incident Response Commander"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/329231?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Agoda",
-   "company_page_url": "https://instantjobsalert.com/companies/agoda",
-   "first_seen_at": "2026-11-26T02:57:53Z",
-   "is_remote": false,
-   "location": "Gurugram",
-   "title": "Backend Engineer Manager (Gurugram based)"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/328981?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "SiteMinder",
-   "company_page_url": "https://instantjobsalert.com/companies/siteminder",
-   "first_seen_at": "2026-11-26T01:59:13Z",
-   "is_remote": false,
-   "location": "Pune",
-   "title": "Senior Software Engineer (Salesforce)"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/328977?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Motive",
-   "company_page_url": "https://instantjobsalert.com/companies/motive",
-   "first_seen_at": "2026-11-26T01:55:33Z",
-   "is_remote": false,
-   "location": "Bangalore, India",
-   "title": "Software Engineer, Workforce Management"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/328606?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T23:27:51Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "Oracle Fusion HCM Techniacal - Sr. Principal Consultant | Tech Consulting Manager"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/327491?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Salesforce",
-   "company_page_url": "https://instantjobsalert.com/companies/salesforce",
-   "first_seen_at": "2026-11-25T19:42:48Z",
-   "is_remote": false,
-   "location": "India - Bangalore",
-   "title": "Salesforce Experience Architect"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/327438?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Nvidia",
-   "company_page_url": "https://instantjobsalert.com/companies/nvidia",
-   "first_seen_at": "2026-11-25T19:33:28Z",
-   "is_remote": false,
-   "location": "India, Bengaluru",
-   "title": "Senior Mask Design Engineer – Hardware"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/327437?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Nvidia",
-   "company_page_url": "https://instantjobsalert.com/companies/nvidia",
-   "first_seen_at": "2026-11-25T19:33:28Z",
-   "is_remote": false,
-   "location": "India, Bengaluru",
-   "title": "Senior Package Layout Engineer - Hardware"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/327436?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Nvidia",
-   "company_page_url": "https://instantjobsalert.com/companies/nvidia",
-   "first_seen_at": "2026-11-25T19:33:28Z",
-   "is_remote": false,
-   "location": "India, Bengaluru",
-   "title": "Memory Subsystem Firmware Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/327286?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-27T12:31:32Z",
-   "company": "Analog Devices",
-   "company_page_url": "https://instantjobsalert.com/companies/analog-devices",
-   "first_seen_at": "2026-11-25T19:11:53Z",
-   "is_remote": false,
-   "location": "India, Bangalore, Nova",
-   "title": "Analog Design Intern"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/326618?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Philips",
-   "company_page_url": "https://instantjobsalert.com/companies/philips",
-   "first_seen_at": "2026-11-25T18:53:03Z",
-   "is_remote": false,
-   "location": "Bangalore",
-   "title": "Data Scientist"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/326296?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "PDI Technologies",
-   "company_page_url": "https://instantjobsalert.com/companies/pdi-technologies",
-   "first_seen_at": "2026-11-25T17:45:53Z",
-   "is_remote": false,
-   "location": "Chennai",
-   "title": "Test Automation Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/326295?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Conga",
-   "company_page_url": "https://instantjobsalert.com/companies/conga",
-   "first_seen_at": "2026-11-25T17:45:28Z",
-   "is_remote": false,
-   "location": "India - Bangalore",
-   "title": "Software Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/325842?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Ericsson",
-   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
-   "first_seen_at": "2026-11-25T16:52:13Z",
-   "is_remote": false,
-   "location": "Noida, Uttar Pradesh, India, Gurgaon, Haryana, India, Pune, Maharashtra, India, Bangalore, Karnataka, India",
-   "title": "IP Security Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/325587?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Eli Lilly",
-   "company_page_url": "https://instantjobsalert.com/companies/eli-lilly",
-   "first_seen_at": "2026-11-25T16:09:33Z",
-   "is_remote": false,
-   "location": "India, Hyderabad",
-   "title": "QA Representative - API EM"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/325510?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "PayPal",
-   "company_page_url": "https://instantjobsalert.com/companies/paypal",
-   "first_seen_at": "2026-11-25T15:55:38Z",
-   "is_remote": false,
-   "location": "Bangalore, Karnataka, India",
-   "title": "ServiceNow ITOM Architect"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/325091?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Eli Lilly",
-   "company_page_url": "https://instantjobsalert.com/companies/eli-lilly",
-   "first_seen_at": "2026-11-25T15:00:14Z",
-   "is_remote": false,
-   "location": "India, Bangalore",
-   "title": "Study Build Programmer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324979?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "LeadSquared",
-   "company_page_url": "https://instantjobsalert.com/companies/leadsquared",
-   "first_seen_at": "2026-11-25T14:40:29Z",
-   "is_remote": false,
-   "location": "Bangalore, Karnataka, India",
-   "title": "Lead - AI and Application Security"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324548?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Bosch",
-   "company_page_url": "https://instantjobsalert.com/companies/bosch",
-   "first_seen_at": "2026-11-25T14:30:56Z",
-   "is_remote": false,
-   "location": "bengaluru, in",
-   "title": "Hardware Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324514?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "DigitalOcean",
-   "company_page_url": "https://instantjobsalert.com/companies/digitalocean",
-   "first_seen_at": "2026-11-25T14:21:50Z",
-   "is_remote": false,
-   "location": "Bengaluru",
-   "title": "Staff Software Engineer, Applied ML"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324439?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Atlassian",
-   "company_page_url": "https://instantjobsalert.com/companies/atlassian",
-   "first_seen_at": "2026-11-25T14:10:36Z",
-   "is_remote": true,
-   "location": "Bengaluru - India - Bengaluru, 560071 India, Remote - Remote",
-   "title": "Principal Software Engineer - Trusted Data Platform"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324255?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Celonis",
-   "company_page_url": "https://instantjobsalert.com/companies/celonis",
-   "first_seen_at": "2026-11-25T13:57:45Z",
-   "is_remote": false,
-   "location": "Bangalore, India",
-   "title": "Analytics Engineer_IC2"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324248?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Everpure",
-   "company_page_url": "https://instantjobsalert.com/companies/everpure",
-   "first_seen_at": "2026-11-25T13:56:10Z",
-   "is_remote": false,
-   "location": "Bangalore, India",
-   "title": "Member of Technical Staff - Flash Array (Files)"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324184?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Conga",
-   "company_page_url": "https://instantjobsalert.com/companies/conga",
-   "first_seen_at": "2026-11-25T13:49:40Z",
-   "is_remote": false,
-   "location": "India - Bangalore",
-   "title": "Data Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324131?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": "2026-11-28T22:29:39Z",
-   "company": "Gartner",
-   "company_page_url": "https://instantjobsalert.com/companies/gartner",
-   "first_seen_at": "2026-11-25T13:40:51Z",
-   "is_remote": false,
-   "location": "Gurgaon",
-   "title": "Software Engineer - React Fullstack (React - Primary + Java/Python/.Net)"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/324052?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "VOIS (Vodafone)",
-   "company_page_url": "https://instantjobsalert.com/companies/vois-vodafone",
-   "first_seen_at": "2026-11-25T13:26:45Z",
-   "is_remote": false,
-   "location": "Pune, India",
-   "title": "Java Backend Developer - Digital One - CRM - VOIS"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323921?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Toast",
-   "company_page_url": "https://instantjobsalert.com/companies/toast",
-   "first_seen_at": "2026-11-25T13:04:35Z",
-   "is_remote": false,
-   "location": "Bengaluru, Karnataka, India",
-   "title": "Senior Software Engineer, AI Agent & Experience Team"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323907?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T13:01:45Z",
-   "is_remote": false,
-   "location": "India",
-   "title": "Senior Platform Software Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323870?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Ericsson",
-   "company_page_url": "https://instantjobsalert.com/companies/ericsson",
-   "first_seen_at": "2026-11-25T12:55:15Z",
-   "is_remote": false,
-   "location": "Bangalore, Karnataka, India",
-   "title": "Senior Manager FPGA"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323840?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Samsara",
-   "company_page_url": "https://instantjobsalert.com/companies/samsara",
-   "first_seen_at": "2026-11-25T12:50:05Z",
-   "is_remote": false,
-   "location": "Bengaluru - BLR1",
-   "title": "Senior Software Engineer II"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323689?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Hevo Data",
-   "company_page_url": "https://instantjobsalert.com/companies/hevo-data",
-   "first_seen_at": "2026-11-25T12:42:05Z",
-   "is_remote": false,
-   "location": "Pune, Maharashtra",
-   "title": "Associate SDE- Pune"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323688?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Zeta",
-   "company_page_url": "https://instantjobsalert.com/companies/zeta",
-   "first_seen_at": "2026-11-25T12:41:15Z",
-   "is_remote": false,
-   "location": "Mumbai",
-   "title": "Manager Site Reliability Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323613?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "GoKwik",
-   "company_page_url": "https://instantjobsalert.com/companies/gokwik",
-   "first_seen_at": "2026-11-25T12:25:25Z",
-   "is_remote": false,
-   "location": "Gurugram, HR, India",
-   "title": "Software Development Engineer III"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323590?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Grab",
-   "company_page_url": "https://instantjobsalert.com/companies/grab",
-   "first_seen_at": "2026-11-25T12:19:45Z",
-   "is_remote": false,
-   "location": "Bangalore, in",
-   "title": "Senior Software Engineer, Backend"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323563?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Applied Materials",
-   "company_page_url": "https://instantjobsalert.com/companies/applied-materials",
-   "first_seen_at": "2026-11-25T12:15:35Z",
-   "is_remote": false,
-   "location": "Bangalore, IND",
-   "title": "Lead System Hardware Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323527?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Microsoft",
-   "company_page_url": "https://instantjobsalert.com/companies/microsoft",
-   "first_seen_at": "2026-11-25T12:05:35Z",
-   "is_remote": false,
-   "location": "India, Telangana, Hyderabad",
-   "title": "Software Engineer II"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323442?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Mastercard",
-   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
-   "first_seen_at": "2026-11-25T11:52:28Z",
-   "is_remote": false,
-   "location": "Pune, India",
-   "title": "Senior Software Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323439?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Mastercard",
-   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
-   "first_seen_at": "2026-11-25T11:52:28Z",
-   "is_remote": false,
-   "location": "Pune, India",
-   "title": "Manager, Software Engineering"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323435?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "SPAN",
-   "company_page_url": "https://instantjobsalert.com/companies/span",
-   "first_seen_at": "2026-11-25T11:51:58Z",
-   "is_remote": false,
-   "location": "Bengaluru",
-   "title": "Platform Infrastructure / Site Reliability Engineer"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323377?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Mastercard",
-   "company_page_url": "https://instantjobsalert.com/companies/mastercard",
-   "first_seen_at": "2026-11-25T11:39:43Z",
-   "is_remote": false,
-   "location": "Pune, India",
-   "title": "Lead Software Engineer - Java Spring Boot, Kafka and Event-Driven Architecture"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323371?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "Software Development Consultant (Cerner Command Language)"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323368?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "Applied AI Architect for Oracle Fusion ERP and SCM"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323366?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "BENGALURU, KARNATAKA, India",
-   "title": "Senior Integrated Technology Architect"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323364?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "India",
-   "title": "Applied AI Architect"
-  },
-  {
-   "apply_url": "https://instantjobsalert.com/go/323363?c=github&utm_source=github&utm_campaign=india-tech-product-company-jobs",
-   "closed_at": null,
-   "company": "Oracle",
-   "company_page_url": "https://instantjobsalert.com/companies/oracle",
-   "first_seen_at": "2026-11-25T11:39:13Z",
-   "is_remote": false,
-   "location": "India",
-   "title": "Senior Data Architect"
   }
  ]
 }
